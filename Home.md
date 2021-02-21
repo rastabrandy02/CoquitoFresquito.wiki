@@ -15,5 +15,12 @@
 ### Anna Metreveli
  * Art/Design
  * [aNnAm2606](https://github.com/aNnAm2606)  
-
+## Sections Index
+1. [Home](https://github.com/rastabrandy02/CoquitoFresquito/wiki)
+2. [General Analysis](https://github.com/rastabrandy02/CoquitoFresquito/wiki/General-analysis)
+3. [Design](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design)
+4. [UI](https://github.com/rastabrandy02/CoquitoFresquito/wiki/UI)
+5. [Audio](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Audio)
+6. [Art](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Art)
+7. [External Links](https://github.com/rastabrandy02/CoquitoFresquito/wiki/External-Links)
 > We don't own any of the information or images of this wiki. 1943 : The Battle of Midway and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
