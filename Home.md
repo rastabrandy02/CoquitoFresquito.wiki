@@ -1,7 +1,8 @@
 # Coquito Fresquito Project 1 : 1943: The Battle of Midway
 ## Team Photo
 ## 1943: The battle of midway
-1943: The Battle of Midway is a 1987 shoot 'em up arcade game developed and published by Capcom. 
+1943: The Battle of Midway is a 1987 shoot 'em up arcade game developed and published by Capcom.
+![](https://s19.postimg.cc/qsrdgmdw3/206702-1943-the-battle-of-midway-nes-front-cover.jpg)
 ## Team Members
 ### Jose Antonio Atencia
  * Q&A  
