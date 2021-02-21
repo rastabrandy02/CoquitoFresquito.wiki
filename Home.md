@@ -2,6 +2,7 @@
 ## Team Photo
 ## 1943: The battle of midway
 1943: The Battle of Midway is a 1987 shoot 'em up arcade game developed and published by Capcom. The second title in the 19xx series, released three years after the original, 1943 continues from where 1942 left off. After the Super Ace fighter plane successfully destroys an entire fleet of Japanese jets, its next mission is to take out an enemy battle ship. Taking place during World War II, 1943 has 16 levels divided into five stages. This war themed arcade video game uses two action buttons and eight-way directional controls.
+
 ![](https://s19.postimg.cc/qsrdgmdw3/206702-1943-the-battle-of-midway-nes-front-cover.jpg)
 ## Team Members
 ### Jose Antonio Atencia
