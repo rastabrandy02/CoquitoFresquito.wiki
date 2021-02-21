@@ -6,6 +6,7 @@
 <p align="center">
   <img src="https://s19.postimg.cc/qsrdgmdw3/206702-1943-the-battle-of-midway-nes-front-cover.jpg">
 </p>
+
 ## Team Members
 ### Jose Antonio Atencia
  * Q&A  
