@@ -38,10 +38,14 @@ With the Super Ace now being fully controllable, you can make use of the standar
 Two small to mid-sized boats sail slightly ahead of a larger enemy. While the two escort boats can be eliminated with a few rounds, the large heavy cruiser is equipped with five rapid-firing guns. When the main enemy has been shot down, level 1 is complete.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
-![]() | Green Ship | 1 | 100 | Basic enemy | -
-![]() | Red Ship | 1 | 100 | Similar to the green ship but it flies doing circles | -
-![]() | 
-
+![]() | Green plane | 1 | 100 | Basic enemy | -
+![]() | Red plane | 1 | 100 | Similar to the green ship but it flies doing circles | -
+![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern | -
+![]() | Red
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green ship, but goes at the same direction as the Super Ace | -
+![]() | Shooting green bimotor plane | 32 | 6000 | Mini boss that shoots in a sinusoidal way and goes at the same direction as the Super Ace | -
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | -
+![]() | Tone | - | 26300 | The boss of the stage, has 5 midle turrets 4 side turrets and a central core | -
 ## Stage 2
 On this stage, the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of Kaga. It is strategically located in the middle of the first two boats that you encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
 
