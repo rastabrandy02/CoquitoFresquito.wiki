@@ -25,7 +25,7 @@
     * [Checkpoints](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#checkpoints)
     * [Shooting](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#shooting)
     * [Power ups](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#power-ups)
-    * [Hit Points, Score and lives](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##hit-points-score-and-lives)
+    * [Hit Points, Score and lives](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#hit-points-score-and-lives)
 * [Controls](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Controls)
 
 # Narrative Structure
