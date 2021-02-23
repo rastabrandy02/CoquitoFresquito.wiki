@@ -53,9 +53,7 @@
 ## Checkpoints
 ## Shooting
 ## Power Ups
-## Hit Points, Score, and lives
-# Controls
-## Pickups
+The player can upgrade his ship along the stage, by picking up power ups.
 Sprites | Name | Description
 ------------ | ------------ | -------------
  | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
@@ -70,6 +68,10 @@ Sprites | Name | Description
  | Bonus items | There are a variety of hidden bonus items referencing other Capcom games, and are revealed under certain circumstances. They consist of barrels, bamboo shoots, strawberries, and in some cases, cow icons. There is also the maneki-neko, which appears under certain circumstances and teleports around the screen, but when collected, grants the player the Laser power-up. WARNING: The maneki-neko can also act as a distraction to leave you open for enemy attack!
  | Sakichi | A five-pointed star icon providing 5,000 bonus points and completely fills up the weapon usage timer upon acquisition. Very rare, and can only be acquired in certain levels by shooting a Messerschmitt Me 163 Komet in way that makes it spin out and turn into a star.
  | Mobi-chan | The chibi version of the Mobilsuit from Side Arms Hyper Dyne. This appears when the player completely destroys an enemy aircraft carrier (100% destruction rate), and during the sequence in which it explodes with debris flying around and the bridge blows up. Shooting Mobi-chan earns the player 100,000 points (which happens only in certain levels).
+## Hit Points, Score, and lives
+# Controls
+
+
 
 ## Bosses
 
