@@ -30,15 +30,37 @@
 
 # Narrative Structure
 # Analysis of each level
+
 ## Stage 1
+At the beginning of 1943 – The Battle of Midway, the Super Ace is being housed in a U.S. air ship. As numerous enemies engage the airship, you will pilot the Super Ace as it takes flight to avoid crashing.
+With the Super Ace now being fully controllable, you can make use of the standard shotgun weapon to destroy the three enemy ships that wait below.
+
+Two small to mid-sized boats sail slightly ahead of a larger enemy. While the two escort boats can be eliminated with a few rounds, the large heavy cruiser is equipped with five rapid-firing guns. When the main enemy has been shot down, level 1 is complete.
+
 ## Stage 2
+On this stage, the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of Kaga. It is strategically located in the middle of the first two boats that you encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
+
 ## Stage 3
+This is a boss stage that rewards successful players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways; by shooting in a pattern that alternates between three and five shots. Use the directional keys and your roll and loop power-ups to avoid gunfire from the Akayo airship. Once you have disabled the Akayo, your next target will be the Fuso.
+
 ## Stage 4
+The Fuso enemy Japanese mother bomber is easily eliminated. Shoot down the single escort plane that tails Fuso, and then focus on the remaining enemy ship. Defeating the Fuso battleship gives you no additional bonuses, but you can gain a specialty weapon at the beginning of the stage.
+
 ## Stage 5
+Akagi is a large aircraft carrier that houses an unlimited number of fighter jets and flies alongside a single escort plane. Enemy planes can launch from one of two compartment levels on the Akagi. You will need to take out all Japanese fighter planes that emerge from the Akagi, shoot down the escort, and finally, defeat the aircraft carrier itself.
+
 ## Stage 6
+The Daihitryu stage consists of nothing but Japanese fighter jets. The escort power-up also appears on level 6. Shoot and navigate around all enemy planes on the screen in order to beat this level. When Daihiryu is complete, your total energy capacity will become larger, going from 72 up to 80.
+
 ## Stage 7
+On the Ise stage, a battleship flanked by thee escorts needs to be defeated. The ship is equipped with cannons, and it can send out additional enemies from the rear propeller. On this level, players have the opportunity to find two different special icons. The Yashichi symbol comes up in 1943 for the first time, giving bonus points to all players that can shoot it. The special fruit emblem also yields bonus points.
+
 ## Stage 8
+Level 8 features another Japanese aircraft carrier. The Super Ace has to destroy four flying escorts along with the Hiryu to proceed. Multiple escort power-ups are scattered throughout the Hiryu stage. The Hiryu aircraft carrier fires cannons and sends out fighter jets.
+
 ## Stage 9
+This ninth level named Akayo is not to be confused with the fourth stage of the same name. Both Ayako bosses are mother bomber planes, but the enemy appears on level nine is harder to destroy. After you have shot all escort planes, start your assault on the Ayako. It will take more bullets to defeat Ayako 2, but you will also get a special bonus at the end. Total energy storage capacity increases by another 8 points.
+
 ## Stage 10
 ## Stage 11
 ## Stage 12
