@@ -1,34 +1,64 @@
 # Design
 # Page content
 * [Narrative structure](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Narrative-Structure)
-* [Analisis of each level]()
-    * [Stage 1]()
-    * [Stage 2]()
-    * [Stage 3]()
-    * [Stage 4]()
-    * [Stage 5]()
-    * [Stage 6]()
-    * [Stage 7]()
-    * [Stage 8]()
-    * [Stage 9]()
-    * [Stage 10]()
-    * [Stage 11]()
-    * [Stage 12]()
-    * [Stage 13]()
-    * [Stage 14]()
-    * [Stage 15]()
-    * [Stage 16]()
-* [Gameplay]()
-* [Mechanics]()
-    * [
-    * [
-    * [
+* [Analisis of each level](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Analisis-of-each-level)
+    * [Stage 1](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-1)
+    * [Stage 2](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-2)
+    * [Stage 3](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-3)
+    * [Stage 4](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-4)
+    * [Stage 5](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-5)
+    * [Stage 6](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-6)
+    * [Stage 7](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-7)
+    * [Stage 8](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-8)
+    * [Stage 9](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-9)
+    * [Stage 10](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-10)
+    * [Stage 11](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-11)
+    * [Stage 12](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-12)
+    * [Stage 13](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-13)
+    * [Stage 14](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-14)
+    * [Stage 15](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-15)
+    * [Stage 16](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Stage-16)
+* [Gameplay](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Gameplay)
+* [Mechanics](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Mechanics)
+    * [Difficulty](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Difficulty)
+    * [Movement](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##Movement)
+    * [Checkpoints](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##checkpoints)
+    * [Shooting](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##shooting)
+    * [Power ups](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##power-ups)
+    * [Hit Points, Score and lives](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design##hit-points-score-and-lives)
+* [Controls](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Controls)
 
 # Narrative Structure
+# Analysis of each level
+## Stage 1
+## Stage 2
+## Stage 3
+## Stage 4
+## Stage 5
+## Stage 6
+## Stage 7
+## Stage 8
+## Stage 9
+## Stage 10
+## Stage 11
+## Stage 12
+## Stage 13
+## Stage 14
+## Stage 15
+## Stage 16
+# Gameplay
+# Mechanics
+## Difficulty
+## Movement
+## Checkpoints
+## Shooting
+## Power Ups
+## Hit Points, Score, and lives
+# Controls
 ## Pickups
 Sprites | Name | Description
 ------------ | ------------ | -------------
- | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.  
+ | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
  | Auto | Rapid-fire, large-caliber machine guns. Easy to use and are more powerful than the standard guns. Replaced by the Laser in 1943 Kai.  
  | Shell | Fires high-damaging shells in a straight line with no spread. Powerful, but it would take some doing to line up accurate shots. A wider spread   can be achieved with the Side Fighters power-up.
  | Shot Gun | A short-ranged weapon that fires a powerful spreading blast of anti-aircraft buckshot. Poor reach and slow rate of fire, but useful in the right hands. It can also destroy enemy projectiles. Can be upgraded for improved range and firepower by collecting the Shot Gun icon twice in a row. This power-up was reworked in 1943 Kai, with a more reliable projectile spread and twice the power than in the original.
