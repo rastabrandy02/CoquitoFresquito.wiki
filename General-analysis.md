@@ -7,8 +7,11 @@ Genre: Scrolling Shooter
 
 ## 2
 CAPCOM COMMANDO HARDWARE:
+
 CPU : Z80 @ 6 MHz
+
 Sound CPU : Z80 @ 3 MHz
+
 Sound Chip : 2 x YM2203 @ 1.5 MHz
 
 Sound: Amplified Mono (one channel)
