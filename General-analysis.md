@@ -2,6 +2,7 @@
 
 ## 1
 Class: Wide Release
+
 Genre: Scrolling Shooter
 
 ## 2
