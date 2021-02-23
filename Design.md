@@ -36,6 +36,8 @@ At the beginning of 1943 – The Battle of Midway, the Super Ace is being housed
 With the Super Ace now being fully controllable, you can make use of the standard shotgun weapon to destroy the three enemy ships that wait below.
 
 Two small to mid-sized boats sail slightly ahead of a larger enemy. While the two escort boats can be eliminated with a few rounds, the large heavy cruiser is equipped with five rapid-firing guns. When the main enemy has been shot down, level 1 is complete.
+Image | Name | Hit Points | Description | Other stages where it can be found
+-|-|-|-|-
 
 ## Stage 2
 On this stage, the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of Kaga. It is strategically located in the middle of the first two boats that you encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
