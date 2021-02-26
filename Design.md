@@ -76,6 +76,7 @@ This ninth level named Akayo is not to be confused with the fourth stage of the 
 ## Stage 15
 ## Stage 16
 # Gameplay
+
 # Mechanics
 ## Difficulty
 ## Movement
