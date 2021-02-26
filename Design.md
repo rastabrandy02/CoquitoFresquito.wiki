@@ -32,10 +32,8 @@
 # Analysis of each level
 
 ## Stage 1
-At the beginning of 1943 – The Battle of Midway, the Super Ace is being housed in a U.S. air ship. As numerous enemies engage the airship, you will pilot the Super Ace as it takes flight to avoid crashing.
-With the Super Ace now being fully controllable, you can make use of the standard shotgun weapon to destroy the three enemy ships that wait below.
+At the beginning of 1943 – The Battle of Midway, your ship gets destroyed, your mission is try to destroy the enemy's battle ship Tone the boss of the stage, to deal with it first the Super Ace the plane that the player controls has to get trought other enemy planes, and boats.
 
-Two small to mid-sized boats sail slightly ahead of a larger enemy. While the two escort boats can be eliminated with a few rounds, the large heavy cruiser is equipped with five rapid-firing guns. When the main enemy has been shot down, level 1 is complete.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ![]() | Green plane | 1 | 100 | Basic enemy | -
@@ -47,7 +45,7 @@ Image | Name | Hit Points | Points | Description | Other stages where it can be 
 ![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | -
 ![]() | Tone | - | 26300 | The boss of the stage, has 5 midle turrets 4 side turrets and a central core | -
 ## Stage 2
-On this stage, the Super Ace must shoot boats, planes and an aircraft carrier. The special fruit icon can be collected at the beginning of Kaga. It is strategically located in the middle of the first two boats that you encounter. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
+On this stage, the Super Ace must shoot boats, planes and an aircraft carrier. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
 
 ## Stage 3
 This is a boss stage that rewards successful players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways; by shooting in a pattern that alternates between three and five shots. Use the directional keys and your roll and loop power-ups to avoid gunfire from the Akayo airship. Once you have disabled the Akayo, your next target will be the Fuso.
