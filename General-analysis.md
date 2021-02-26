@@ -28,7 +28,7 @@ Sound Chip : 2 x YM2203 @ 1.5 MHz
 
 Sound: Amplified Mono (one channel)
 ### Window resolution
-Z | Horizontal | Vertical
+![]() | Horizontal | Vertical
 -|-|-
 Scan Frequency | 15.72 KHz | 60.0 Hz
 Scan Period | 63.6 µSec | 16.7 mSec
