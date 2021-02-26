@@ -28,15 +28,16 @@ Sound Chip : 2 x YM2203 @ 1.5 MHz
 
 Sound: Amplified Mono (one channel)
 ### Window resolution
-* HORIZONTAL                    VERTICAL
-Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
-   Scan Period: 63.6 µSec       Scan Period: 16.7 mSec
-  Active Video: 46.9 µSec      Active Video: 15.3 mSec
-   Video Delay: 11.9 µSec       Video Delay:  1.2 mSec
-    Sync Pulse:  4.7 µSec        Sync Pulse:  0.2 mSec
-     Scan Line: 456 Pixels           Screen: 262 Lines
-    Resolution: 336 Pixels       Resolution: 240 Lines
-    Clock Freq: 7.16 MHz
+X | Horizontal | Vertical
+-|-|-
+Scan Frequency | 15.72 KHz | 60.0 Hz
+Scan Period | 63.6 µSec | 16.7 mSec
+Active Video | 46.9 µSec | 15.3 mSec
+Video Delay| 11.9 µSec | 1.2 mSec
+Sync Pulse | 4.7 µSec | 0.2 mSec
+Scan-Line | 456 Pixels | 262 Lines
+Resolution | 336 Pixels | 240 Lines
+Clock Freq | 7.16 MHz | 
 
 ## 3
 
