@@ -1,11 +1,19 @@
 # General Analysis
 
-## 1
+## Genre
+1943 is a Shoot'em up subcategory called Vertical scrolling shooter.
+Similar games besides the 19XX series are:
+-Vulgus(1984)
+-Desperado(1985)
+-Argus(1986)
+-Legendary wings(1987)
+-Aerofighters(1992)
+
 Class: Wide Release
 
 Genre: Scrolling Shooter
 
-In Japan, Game Machine listed 1943: Midway Kaisen in their July 15, 1987 issue as being the most-popular arcade game at the time.[4] Game Machine also listed 1943 Kai: Midway Kaisen in their August 1, 1988 issue as being the sixteenth most-popular arcade game at the time.[5]
+In Japan, Game Machine listed 1943: Midway Kaisen in their July 15, 1987 issue as being the most popular arcade game at the time.[4] Game Machine also listed 1943 Kai: Midway Kaisen in their August 1, 1988 issue as being the sixteenth most-popular arcade game at the time.[5]
 
 ## 2
 CAPCOM COMMANDO HARDWARE:
