@@ -2,34 +2,33 @@
 
 ## Genre
 1943 is a Shoot'em up subcategory called Vertical scrolling shooter.
+
 Similar games besides the 19XX series are:
 
--Vulgus(1984)
--Desperado(1985)
--Argus(1986)
+* Vulgus(1984)
+* Desperado(1985)
+* Argus(1986)
+* Legendary wings(1987)
+* Aerofighters(1992)
 
--Legendary wings(1987)
+## Positioning
+The game was released globally, making it fairly popular.
 
--Aerofighters(1992)
+In Japan, in 1987 this game was the most popular arcade game at the time, and in 1988 it was the sixteenth most-popular arcade game at the time.
 
-Class: Wide Release
-
-Genre: Scrolling Shooter
-
-In Japan, Game Machine listed 1943: Midway Kaisen in their July 15, 1987 issue as being the most popular arcade game at the time.[4] Game Machine also listed 1943 Kai: Midway Kaisen in their August 1, 1988 issue as being the sixteenth most-popular arcade game at the time.[5]
-
-## 2
-CAPCOM COMMANDO HARDWARE:
+## Technical profile
+### Hardware used
+Name: CAPCOM COMMANDO HARDWARE
 
 CPU : Z80 @ 6 MHz
-
+### Sound
 Sound CPU : Z80 @ 3 MHz
 
 Sound Chip : 2 x YM2203 @ 1.5 MHz
 
 Sound: Amplified Mono (one channel)
-
-HORIZONTAL                    VERTICAL
+### Window resolution
+* HORIZONTAL                    VERTICAL
 Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
    Scan Period: 63.6 µSec       Scan Period: 16.7 mSec
   Active Video: 46.9 µSec      Active Video: 15.3 mSec
