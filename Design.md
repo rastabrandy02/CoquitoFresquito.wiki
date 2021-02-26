@@ -79,11 +79,22 @@ This ninth level named Akayo is not to be confused with the fourth stage of the 
 
 # Mechanics
 ## Difficulty
+The difficulty of the game increases as the player advances through each stage, making the enemies shoot more, spawning more enemies and introducing new ones
 ## Movement
-## Checkpoints
-## Shooting
+- The player can move its character trough the screen in the x-y axis, facing upwards
+- If the player moves and collides with an enemy, the player's energy will be reduced significantly and the enemy will be destroyed or damaged depending of its size
+- The player is able to move while the dodge animation is playing and when the scrolling of the map is stopped due to certain circumstances
+## Combat
+- Shooting: The player must press the shooting button repeatedly in order to shoot unless he has the "Auto" power up, then the player can hold the shooting button for a second.
+- Bombs: When a bomb is used, a small part of the player's energy will drop (This action can't be done if the energy is too low). If the player is in a "high altitude" scene, the bomb will destroy all bullets and small enemies but will only damage bigger enemies. If the player is in a "low altitude" scene, the bomb will also stop the scrolling of the map and, therefore, the movement of the ships.
+- Dodge: The player can also do a looping that, while the animation is playing, will ignore collisions with enemies or bullets, lending the player a small time window to dodge incoming threats. Each time the player spawns (at the start of each stage and each time a new coin is introduced to keep playing) the player is given 2 uses of the dodge, marked as a capital R at the top of the screen. If those aro not used by the end of the stage, they will be transformed into 1000 points for each dodge use.
+## Fail State
+If the player's energy drops below 0, the plane will be destroyed and a message will appear asking for more coins if the player wants to continue. When the player introduces more coins, the game uses a bomb to clear the space arround the player for a safe spawn. If the player doesn't introduce more coins in 10 seconds, the game will be over, the player will be asked to introduce three letters to store the score and the game will return to the title screen.
 ## Power Ups
-The player can upgrade his ship along the stage, by picking up power ups.
+- The player can upgrade his ship along the stage, by picking up power ups.
+- The active power-ups improve your shots in different ways but they have a timer that, when reaches 0, finishes the power-up and returns the shooting mode to the basic one.
+- If the player shoots a power-up, it will roll between the "Pow" power-up and one of the active upgrades until the player takes one of those or stops shooting.
+- If the player has one active power-up  and picks another active one, the shooting mode will be changed and the previous power-up will be lost. Despite loosing the first power-up, the timer of the new activce power-up will be added to the remaining time of the old one. This additon of time can be stacked in order to avoid the basic shots.
 Sprites | Name | Description
 ------------ | ------------ | -------------
  | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
