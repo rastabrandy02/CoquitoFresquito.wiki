@@ -95,6 +95,7 @@ If the player's energy drops below 0, the plane will be destroyed and a message 
 - The active power-ups improve your shots in different ways but they have a timer that, when reaches 0, finishes the power-up and returns the shooting mode to the basic one.
 - If the player shoots a power-up, it will roll between the "Pow" power-up and one of the active upgrades until the player takes one of those or stops shooting.
 - If the player has one active power-up  and picks another active one, the shooting mode will be changed and the previous power-up will be lost. Despite loosing the first power-up, the timer of the new activce power-up will be added to the remaining time of the old one. This additon of time can be stacked in order to avoid the basic shots.
+
 Sprites | Name | Description
 ------------ | ------------ | -------------
  | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
