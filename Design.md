@@ -99,11 +99,11 @@ Sprites | Name | Description
  | Mobi-chan | The chibi version of the Mobilsuit from Side Arms Hyper Dyne. This appears when the player completely destroys an enemy aircraft carrier (100% destruction rate), and during the sequence in which it explodes with debris flying around and the bridge blows up. Shooting Mobi-chan earns the player 100,000 points (which happens only in certain levels).
 ## Hit Points, Score, and lives
 # Controls
--Move: Joystick on the arcade console or the arrow keys on the keyboard
--Shoot: First button in the arcade console or 's' key on keyboard (This action could be implemented on keyboard using a different key)
--Bomb: Second button on the arcade console or 'x' key on keyboard (This action could be implemented on keyboard using a different key)
--Dodge: Pressing the shooting button and the bomb button at the same time
--Start: Start button on the arcade console or enter key on keyboard
+- Move: Joystick on the arcade console or the arrow keys on the keyboard
+- Shoot: First button in the arcade console or 's' key on keyboard (This action could be implemented on keyboard using a different key)
+- Bomb: Second button on the arcade console or 'x' key on keyboard (This action could be implemented on keyboard using a different key)
+- Dodge: Pressing the shooting button and the bomb button at the same time
+- Start: Start button on the arcade console or enter key on keyboard
 
 ## Bosses
 
