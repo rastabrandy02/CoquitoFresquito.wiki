@@ -3,10 +3,15 @@
 ## Genre
 1943 is a Shoot'em up subcategory called Vertical scrolling shooter.
 Similar games besides the 19XX series are:
+
 -Vulgus(1984)
+
 -Desperado(1985)
+
 -Argus(1986)
+
 -Legendary wings(1987)
+
 -Aerofighters(1992)
 
 Class: Wide Release
