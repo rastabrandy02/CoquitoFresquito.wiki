@@ -74,7 +74,8 @@ Image | Name | Hit Points | Points | Description | Other stages where it can be 
 -|-|-|-|-|-
 ## Stage 9
 This ninth level named Akayo is not to be confused with the fourth stage of the same name. Both Ayako bosses are mother bomber planes, but the enemy appears on level nine is harder to destroy. After you have shot all escort planes, start your assault on the Ayako. It will take more bullets to defeat Ayako 2, but you will also get a special bonus at the end. Total energy storage capacity increases by another 8 points.
-
+Image | Name | Hit Points | Points | Description | Other stages where it can be found
+-|-|-|-|-|-
 ## Stage 10
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
