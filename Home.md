@@ -6,9 +6,7 @@
 <p align="center">
   <img src="https://s19.postimg.cc/qsrdgmdw3/206702-1943-the-battle-of-midway-nes-front-cover.jpg">
 </p>
-<p align="center">
-<img src = "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2F1943%3A_The_Battle_of_Midway&psig=AOvVaw2yNmho50cF34V-05zr59g3&ust=1614773636503000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjj19rKke8CFQAAAAAdAAAAABAD">
-</p>
+
 
 ## Team Members
 ### Jose Antonio Atencia
