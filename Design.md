@@ -54,19 +54,19 @@ Image | Name | Hit Points | Points | Description
 ![]() | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down  
 ## Stage 2
 At this stage, the Super Ace must shoot boats, planes and an aircraft carrier. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
-Image | Name | Hit Points | Points | Description | 
+Image | Name | Hit Points | Points | Description  
 -|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy | 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles | 
-![]() | Red fighter | 1 | 100 | A plane that does a circular pattern |
-![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots |
-![]() | Red with red dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward | 
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot | 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace |
-![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | 
-![]() | Armored anti-air ship | 3 (per turret) | 100 (per turret) | A ship similar to the basic anti-air ship | 
-![]() | Big size anti-air ship | 3 (per turret) | 100 (per turret) | A big size shit that has 11 anti-air turrets | 
-![]() | Akayo | - | |Kaga sets the standards for all aircraft carriers that the player is going to encounter later in the game. It is only equipped with small guns on its edges, while the hull has two elevators where enemy aircraft are launched to attack the player. Destroying the first elevator fast will reveal a hidden Holstein | -
+![]() | Green plane | 1 | 100 | Basic enemy 
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles  
+![]() | Red fighter | 1 | 100 | A plane that does a circular pattern 
+![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots 
+![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
+![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
+![]() | Armored anti-air ship | 3 (per turret) | 100 (per turret) | A ship similar to the basic anti-air ship 
+![]() | Big size anti-air ship | 3 (per turret) | 100 (per turret) | A big size shit that has 11 anti-air turrets 
+![]() | Akayo | - | |Kaga sets the standards for all aircraft carriers that the player is going to encounter later in the game. It is only equipped with small guns on its edges, while the hull has two elevators where enemy aircraft are launched to attack the player. Destroying the first elevator fast will reveal a hidden Holstein
 
 ## Stage 3
 This is a boss stage that rewards successful players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways; by shooting in a pattern that alternates between three and five shots. Use the directional keys and your roll and loop power-ups to avoid gunfire from the Akayo airship. Once you have disabled the Akayo, your next target will be the Fuso.
@@ -77,21 +77,35 @@ Image | Name | Hit Points | Points | Description
 ![]() | Green fighter | 1 | 100 | A plane that does a circular pattern 
 ![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
 ![]() | Red seaplane | 1 | 100 | A variant of the red plane that goes from one side to the other of the screen 
-![]() | Red with red dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
 ![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
 ![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
 ![]() | Ayako | - | 0 |Ayako will appear at the top of the screen and stay there. It first shoots a handful of bullets at the player and then shoots a spread of bullets. Only the engines can be hit. Later in the game, the player will face Ayako 2 more times, in stage 9 and 13 respectively  
 ## Stage 4
 The Fuso enemy Japanese mother bomber is easily eliminated. Shoot down the single escort plane that tails Fuso, and then focus on the remaining enemy ship. Defeating the Fuso battleship gives you no additional bonuses, but you can gain a speciality weapon at the beginning of the stage.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles | 1, 2, 3
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern |1, 2, 3
+Image | Name | Hit Points | Points | Description
+-|-|-|-|-
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
+![]() | Green fighter | 1 | 100 | A plane that does a circular pattern
+![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
+![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
+![]() | Fuso | | | Fusō features various guns lined vertically as well as small guns around the bridge. The larger guns mean an increase in firepower meaning that it has a bit more difficulty
 
 ## Stage 5
 Akagi is a large aircraft carrier that houses an unlimited number of fighter jets and flies alongside a single escort plane. Enemy planes can launch from one of the two-compartment levels on the Akagi. You will need to take out all Japanese fighter planes that emerge from the Akagi, shoot down the escort, and finally, defeat the aircraft carrier itself.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
+![]() | Green plane | 1 | 100 | Basic enemy 
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
+![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
+![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
+![]() | Akagi | | | Akagi follows the same template laid by Kaga. It has a wider hull and more guns, however. 
 ## Stage 6
 The Daihitryu stage consists of nothing but Japanese fighter jets. The escort power-up also appears on level 6. Shoot and navigate around all enemy planes on the screen in order to beat this level. When Daihiryu is complete, your total energy capacity will become larger, going from 72 up to 80.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
