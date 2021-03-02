@@ -7,7 +7,7 @@ If the player dies, the energy bar will be substituted with a "Continue?" messag
 On the right side of the game menu we see the same UI, that only appears if there is a second player (Except for the score, that will remain at 0). 
  <p align="center">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/title_screen.png" width=318 height=359>
-</p>  
+</p>   
 - The leaderboard is the menu that appears after dying and shows the highscores stored in that machine.  
 - If a stage is divided in two parts (high altitude and low altitude), the player must defeat at least 70% of the enemies of the high altitude part, if not, a black screen will appear with the % of enemies defeated and a message indicating that the approximation has failed and the mission is aborted, returning the player to the start of the stage.  
 - If the player is not able to defeat the boss of the stage in the time given, a similar menu will appear and the player will return to the start of the stage or to the start of the low altitude section, depending on the stage.  
