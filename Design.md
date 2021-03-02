@@ -96,8 +96,8 @@ Image | Name | Hit Points | Points | Description
 
 ## Stage 5
 Akagi is a large aircraft carrier that houses an unlimited number of fighter jets and flies alongside a single escort plane. Enemy planes can launch from one of the two-compartment levels on the Akagi. You will need to take out all Japanese fighter planes that emerge from the Akagi, shoot down the escort, and finally, defeat the aircraft carrier itself.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
+Image | Name | Hit Points | Points | Description 
+-|-|-|-|-
 ![]() | Green plane | 1 | 100 | Basic enemy 
 ![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
 ![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
@@ -108,8 +108,16 @@ Image | Name | Hit Points | Points | Description | Other stages where it can be 
 ![]() | Akagi | | | Akagi follows the same template laid by Kaga. It has a wider hull and more guns, however. 
 ## Stage 6
 The Daihitryu stage consists of nothing but Japanese fighter jets. The escort power-up also appears on level 6. Shoot and navigate around all enemy planes on the screen in order to beat this level. When Daihiryu is complete, your total energy capacity will become larger, going from 72 up to 80.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
+Image | Name | Hit Points | Points | Description 
+-|-|-|-|-
+![]() | Green plane | 1 | 100 | Basic enemy 
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
+![]() | Green fighter | 1 | 100 | A plane that does a circular pattern
+![]() | Red fighter | 1 | 100 | A plane that goes from one side to another of the screen
+![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots 
+![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
+
 ## Stage 7
 On the Ise stage, a battleship flanked by thee escorts needs to be defeated. The ship is equipped with cannons, and it can send out additional enemies from the rear propeller. On this level, players have the opportunity to find two different special icons. The Yashichi symbol comes up in 1943 for the first time, giving bonus points to all players that can shoot it. The special fruit emblem also yields bonus points.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
