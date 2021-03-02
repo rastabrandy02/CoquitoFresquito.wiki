@@ -38,6 +38,9 @@ Sync Pulse | 4.7 µSec | 0.2 mSec
 Scan-Line | 456 Pixels | 262 Lines
 Resolution | 336 Pixels | 240 Lines
 Clock Freq | 7.16 MHz | 
+<p align="center">
+   <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/General_Analysis/1943-battle-of-midway-cabinet.jpg">
+</p>
 
 ## Info
 ### 1943
