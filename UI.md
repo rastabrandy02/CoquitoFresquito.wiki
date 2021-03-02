@@ -2,7 +2,7 @@
 ## Menu workflow and analisys
 - The first menu we see is the tittle screen in wich the player can only start the game. After the tittle and the introduction the player enters the game menu.  
 <p align="center">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/title_screen.png">
+<height=200 witdth=150 img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/title_screen.png">
 </p>  
 On the top left of this menu we can see the player current score and in the top center, the total highscore. Under the highscore we recognice some capital R's and each one of them represent one use of the dodge.
 If we descend to the bottom left corner we can recognice the player's energy bar with three diferent colors to make it more readable and, under that bar, the current active power-up and the time remaining.
