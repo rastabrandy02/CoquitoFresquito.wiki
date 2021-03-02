@@ -30,6 +30,7 @@
 
 # Narrative Structure
 The game occurs during the 1943's battle of Midway. The battle of Midway happened between the 4th and 7th of June 1942, during the pacific war. During this battle the US stopped the advancement of the japanese, denying the occupation of the Midway atoll. This was one of the most important events of the pacific war since it was an inflection point between the forces involved.
+
 In 1943: The battle of Midway, we start in a carrier ship that is destroyed by the japanese and our objective is to destroy the japanese forces and defeat the main targets of the mission in order to win the battle of Midway.
 # Analysis of each level
 
