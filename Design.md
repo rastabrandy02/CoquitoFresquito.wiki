@@ -97,24 +97,33 @@ This ninth level named Akayo is not to be confused with the fourth stage of the 
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 10
+At the beginning of the Mutsu stage is a fuel refill icon. It is crucial that this refill power-up is obtained because your fuel stores will be running low. The Mutsu is a Japanese battleship that has a multitude of long-range weapons on board. You will need to maneuver the Super Ace away from gunfire and three escorts to complete this level.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 11
+The second version of the Daihiryu stage also features a squadron of enemy jets. However, large sized planes appearing on this level will have the ability to send out smaller attack planes. Although small, the planes will come directly toward the Super Ace, and cause a large amount of damage.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 12
+Completing Yamashiro will give the Super Ace's energy tank a maximum capacity of 96. First, a battleship named Yamashiro, its two escorts and a bevy of attack planes have to be destroyed. There are no known power-ups on this stage. Use the three-way gun to quickly take out all enemies and go on to the next level in 1943.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 13
+On level 13, the Soryu aircraft carrier serves as a dual level launch pad for enemy jets. Your objective is to avoid getting hit by cannon fire while simultaneously shooting all of the attack planes that come out of the Soryu. Destroy at least 90% of the aircraft carrier and you will beat level 13.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 14
+In the Akayo's third appearance, the Japanese mother bomber poses a challenging threat. Shooting more bullets that travel faster, the Akayo 3 is the last enemy plane that you will encounter with this specific set of weapons. The Akayo 3 has to be taken down to 30% health before you can go onto the next stage.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 15
+Both a Yashichi icon and an increased energy gauge size can be obtained by the end of the Nagato stage. In this mission, the pilot of the Super Ace will be approached by six flying escorts while hovering over the battleship below. The Nagato has to be totally annihilated along with its escorts. This Japanese battleship serves as great practice for the last boss on the final stage.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 ## Stage 16
+On the 16th and final level of 1943 – The Battle of Midway, you will have one final opportunity to earn a special icon bonus before facing the last opponent. The Yamato is a sizable battleship that is nearly identical in appearance to the Nagato. Again, you will need to take out a Japanese battleship and its six various escorts.  
+
+The Super Ace will have to make use of everything in its arsenal to bring the Yamato down. The final boss can be quite deceptive as it appears to use standard weapons. A high velocity cannon on board the Yamato is capable of depleting the majority of your energy with one hit. You may receive bonus points for completing the Yamato stage with a high level of accuracy. No additional features or bonus levels become available after the completion of 1943.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
 # Gameplay
