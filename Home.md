@@ -29,4 +29,3 @@
 5. [Audio](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Audio)
 6. [Art](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Art)
 7. [External Links](https://github.com/rastabrandy02/CoquitoFresquito/wiki/External-Links)
-> We don't own any of the information or images of this wiki. 1943 : The Battle of Midway and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
