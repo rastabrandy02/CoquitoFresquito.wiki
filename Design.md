@@ -51,7 +51,7 @@ Image | Name | Hit Points | Points | Description | Other stages where it can be 
 ![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot | 2
 ![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace | 2, 3
 ![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | 2
-![]() | Tone | - | 26300 | The boss of the stage, has 5 middle turrets 4 side turrets and a central core | -
+![]() | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down. | -
 ## Stage 2
 At this stage, the Super Ace must shoot boats, planes and an aircraft carrier. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
