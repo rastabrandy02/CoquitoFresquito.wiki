@@ -39,18 +39,30 @@ At the beginning of 1943 – The Battle of Midway, your ship gets destroyed, you
 
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy | -
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles | -
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern | -
+![]() | Green plane | 1 | 100 | Basic enemy | 2
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles | 2
+![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern | 2
 ![]() | Red with red dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward | -
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace | -
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace | -
-![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | -
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot | 2
+![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace | 2
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | 2
 ![]() | Tone | - | 26300 | The boss of the stage, has 5 middle turrets 4 side turrets and a central core | -
 ## Stage 2
 At this stage, the Super Ace must shoot boats, planes and an aircraft carrier. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
 -|-|-|-|-|-
+![]() | Green plane | 1 | 100 | Basic enemy | 1
+![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles | 1
+![]() | Red fighter | 1 | 100 | A plane that does a circular pattern |
+![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots |
+![]() | Red with red dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward | 1
+![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot | 1
+![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace | 1
+![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets | 1
+![]() | Armored anti-air ship | 3 (per turret) | 100 (per turret) | A ship similar to the basic anti-air ship | 
+![]() | Big size anti-air ship | 3 (per turret) | 100 (per turret) | A big size shit that has 11 anti-air turrets | 
+![]() | Akayo | | |Kaga sets the standards for all aircraft carriers that the player is going to encounter later in the game. It is only equipped with small guns on its edges, while the hull has two elevators where enemy aircraft are launched to attack the player. Destroying the first elevator fast will reveal a hidden Holstein. | -
+
 ## Stage 3
 This is a boss stage that rewards successful players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways; by shooting in a pattern that alternates between three and five shots. Use the directional keys and your roll and loop power-ups to avoid gunfire from the Akayo airship. Once you have disabled the Akayo, your next target will be the Fuso.
 Image | Name | Hit Points | Points | Description | Other stages where it can be found
