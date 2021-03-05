@@ -6,19 +6,25 @@ Round 1, 2, 7, 10, 13, 16
 
 <details>
 <summary>Example</summary>
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/10.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/13.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/16.PNG" width="500">
 </details>
-
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2.PNG)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7.PNG)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/10.PNG)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/13.PNG)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/16.PNG)
 
 [02-Anti Ship Warfare A](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/02-AntiShipWarfareA.ogg)
 Round 1-Tone, 2-Kaga, 7-Ise, 10-Mutsu, 13-Souryu
+
+<details>
+<summary>Example</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1-tone.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2-Kaga.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7-Ise.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/10-Mutsu.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/13-Souryu.PNG" width="500">
+</details>
 
 [03-Ayako](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/03-Ayako.ogg)
 Round 3, 9
