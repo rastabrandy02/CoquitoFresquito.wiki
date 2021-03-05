@@ -88,7 +88,7 @@ Ending
 
 [Audio 19]
 
-[Death Medium Enemy](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00020.wav)
+[High Altitude Bomb](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00020.wav)
 
 [Low Altitude Bomb](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00021.wav)
 
