@@ -70,7 +70,7 @@ Ending
 
 [Audio 10](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00010.wav)
 
-[Audio 11](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00011.wav)
+[Death Small Enemy](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00011.wav)
 
 [Audio 12](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00012.wav)
 
