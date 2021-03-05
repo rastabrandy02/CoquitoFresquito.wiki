@@ -50,7 +50,7 @@ Ending
 
 [Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
 
-[Audio 1](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00001.wav)
+[Triple Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00001.wav)
 
 [Shotgun](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00002.wav)
 
