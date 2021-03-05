@@ -54,7 +54,7 @@ Ending
 
 [Shotgun](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00002.wav)
 
-[Audio 3](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00003.wav)
+[Enemy Damaged](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00003.wav)
 
 [Death](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00004.wav)
 
