@@ -50,11 +50,63 @@ Ending
 
 [Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
 
+[Audio 1](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00001.wav)
+
 [Shotgun](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00002.wav)
+
+[Audio 3](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00003.wav)
 
 [Death](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00004.wav)
 
+[Audio 5](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00005.wav)
+
 [Power-up](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00006.wav)
 
+[Audio 7]
 
+[Audio 8]
+
+[Audio 9]
+
+[Audio 10]
+
+[Audio 11]
+
+[Audio 12]
+
+[Audio 13]
+
+[Audio 14]
+
+[Audio 15]
+
+[Audio 16]
+
+[Audio 17]
+
+[Audio 18]
+
+[Audio 19]
+
+[Audio 20]
+
+[Audio 21]
+
+[Audio 22]
+
+[Audio 23]
+
+[Audio 24]
+
+[Audio 25]
+
+[Audio 26]
+
+[Audio 27]
+
+[Audio 28]
+
+[Audio 29]
+
+[Audio 30]
 
