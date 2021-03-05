@@ -62,51 +62,51 @@ Ending
 
 [Power-up](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00006.wav)
 
-[Audio 7]
+[Audio 7](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00007.wav)
 
-[Audio 8]
+[Audio 8](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00008.wav)
 
-[Audio 9]
+[Audio 9](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00009.wav)
 
-[Audio 10]
+[Audio 10](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00010.wav)
 
-[Audio 11]
+[Audio 11](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00011.wav)
 
-[Audio 12]
+[Audio 12](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00012.wav)
 
-[Audio 13]
+[Audio 13](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00013.wav)
 
-[Audio 14]
+[Audio 14](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00014.wav)
 
-[Audio 15]
+[Audio 15](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00015.wav)
 
-[Audio 16]
+[Audio 16](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00016.wav)
 
-[Audio 17]
+[Audio 17](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00017.wav)
 
-[Audio 18]
+[Audio 18](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00018.wav)
 
 [Audio 19]
 
-[Audio 20]
+[Audio 20](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00020.wav)
 
-[Audio 21]
+[Audio 21](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00021.wav)
 
-[Audio 22]
+[Audio 22](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00022.wav)
 
-[Audio 23]
+[Audio 23](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00023.wav)
 
-[Audio 24]
+[Audio 24](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00024.wav)
 
-[Audio 25]
+[Audio 25](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00025.wav)
 
-[Audio 26]
+[Audio 26](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00026.wav)
 
-[Audio 27]
+[Audio 27](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00027.wav)
 
-[Audio 28]
+[Audio 28](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00028.wav)
 
-[Audio 29]
+[Audio 29](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00029.wav)
 
-[Audio 30]
+[Audio 30](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00030.wav)
 
