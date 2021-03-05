@@ -197,7 +197,7 @@ All levels
 
 [Audio 18](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00018.wav)
 
-[Audio 19]
+[Audio 19]()
 
 [High Altitude Bomb](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00020.wav)
 
