@@ -54,3 +54,7 @@ Ending
 
 [Death](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00004.wav)
 
+[Power-up](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00006.wav)
+
+
+
