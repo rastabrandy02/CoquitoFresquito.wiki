@@ -48,4 +48,4 @@ Ending
 
 ## FX
 
-[Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
+[Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
