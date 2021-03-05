@@ -1,4 +1,5 @@
 # Audio
+## Music
 
 [01-Anti Air Warfare A](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/01-AntiAirWarfareA.ogg)
 Round 1, 2, 7, 10, 13, 16
@@ -45,6 +46,6 @@ Final stage
 [015-Ending](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/015-Ending.ogg)
 Ending
 
-# FX
+## FX
 
-[Algo](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
+[Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
