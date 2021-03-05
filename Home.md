@@ -3,6 +3,7 @@
 <p align="center">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Home/cokitofreskitoteamphoto.png" heigth=600 width=600>
 </p>  
+
 ## 1943: The battle of midway
 1943: The Battle of Midway is a 1987 shoot 'em up arcade game developed and published by Capcom. This second title of the 19XX series takes place 3 years after the original and continues from where 1942 (the sequel) left off. After the Super Ace fighter plane successfully destroyed an entire fleet of Japanese jets, the next mission consists of taking out an enemy battleship. Taking place during World War II, 1943 has 16 levels divided into five stages.
 
