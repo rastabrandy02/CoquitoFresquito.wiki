@@ -4,13 +4,13 @@
 * [Analysis of each level](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#analysis-of-each-level)
     * [Stage 1](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-1)
 * [Gameplay](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Gameplay)
-* [Mechanics](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Mechanics)
-    * [Difficulty](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Difficulty)
-    * [Movement](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Movement)
-    * [Checkpoints](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#checkpoints)
-    * [Shooting](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#shooting)
-    * [Power ups](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#power-ups)
-    * [Hit Points, Score and lives](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#hit-points-score-and-lives)
+    * [Mechanics](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Mechanics)
+       * [Difficulty](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Difficulty)
+       * [Movement](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Movement)
+       * [Checkpoints](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#checkpoints)
+       * [Shooting](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#shooting)
+       * [Power ups](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#power-ups)
+       * [Hit Points, Score and lives](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#hit-points-score-and-lives)
 * [Controls](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Controls)
 
 # Narrative Structure
@@ -23,6 +23,9 @@ In 1943: The battle of Midway, we start in a carrier ship that is destroyed by t
 
 
 # Analysis of each level
+- We are going to analize the first level of 1943:The battle of midway.
+- All the hit points are analized with the defaul weapon of the Super Ace
+
 
 ## Stage 1
 At the beginning of 1943 – The Battle of Midway, your ship gets destroyed, your mission is to try to destroy the enemy's battleship Tone the boss of the stage, to deal with it first the Super Ace the plane that the player controls has to get through other enemy planes and boats.
@@ -37,22 +40,25 @@ Image | Name | Hit Points | Points | Description
 ![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
 ![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
 ![]() | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down  
+
+- In terms of difficulty the first stage is a kind of tutorial to get used to the mechanics of the game, during the level the difficulty goes up by adding more enemies to fight.
+
 # Gameplay
 
-# Mechanics
-## Difficulty
+## Mechanics
+### Difficulty
 The difficulty of the game increases as the player advances through each stage, making the enemies shoot more, spawning more enemies and introducing new ones
-## Movement
+### Movement
 - The player can move its character trough the screen in the x-y axis, facing upwards
 - If the player moves and collides with an enemy, the player's energy will be reduced significantly and the enemy will be destroyed or damaged depending on its size
 - The player is able to move while the dodge animation is playing and when the scrolling of the map is stopped due to certain circumstances
-## Combat
+### Combat
 - Shooting: The player must press the shooting button repeatedly in order to shoot unless he has the "Auto" power-up, then the player can hold the shooting button for a second.
 - Bombs: When a bomb is used, a small part of the player's energy will drop (This action can't be done if the energy is too low). If the player is in a "high altitude" scene, the bomb will destroy all bullets and small enemies but will only damage bigger enemies. If the player is in a "low altitude" scene, the bomb will also stop the scrolling of the map and, therefore, the movement of the ships.
 - Dodge: The player can also do looping that, while the animation is playing, will ignore collisions with enemies or bullets, lending the player a small time window to dodge incoming threats. Each time the player spawns (at the start of each stage and each time a new coin is introduced to keep playing) the player is given 2 uses of the dodge, marked as a capital R at the top of the screen. If that is not used by the end of the stage, they will be transformed into 1000 points for each dodge use.
 ## Fail State
 If the player's energy drops below 0, the plane will be destroyed and a message will appear asking for more coins if the player wants to continue. When the player introduces more coins, the game uses a bomb to clear the space around the player for a safe spawn. If the player doesn't introduce more coins in 10 seconds, the game will be over, the player will be asked to introduce three letters to store the score and the game will return to the title screen.
-## Power-Ups
+### Power-Ups
 - The player can upgrade his ship along the stage, by picking up power-ups.
 - The active power-ups improve your shots in different ways but they have a timer that, when reaches 0, finishes the power-up and returns the shooting mode to the basic one.
 - If the player shoots a power-up, it will roll between the "Pow" power-up and one of the active upgrades until the player takes one of those or stops shooting.
@@ -72,7 +78,8 @@ Sprites | Name | Description
 ![]()  | Bonus items | There are a variety of hidden bonus items referencing other Capcom games and are revealed under certain circumstances. They consist of barrels, bamboo shoots, strawberries, and in some cases, cow icons. There is also the Maneki-Neko, which appears under certain circumstances and teleports around the screen, but when collected, grants the player the Laser power-up. WARNING: The Maneki-Neko can also act as a distraction to leave you open for enemy attack!
 ![]()  | Sakichi | A five-pointed star icon providing 5,000 bonus points and completely fills up the weapon usage timer upon acquisition. Very rare, and can only be acquired in certain levels by shooting a Messerschmitt Me 163 Komet in a way that makes it spin out and turn into a star.
 ![]()  | Mobi-chan | The chibi version of the Mobilsuit from Side Arms Hyper Dyne. This appears when the player completely destroys an enemy aircraft carrier (100% destruction rate), and during the sequence in which it explodes with debris flying around and the bridge blows up. Shooting Mobi-chan earns the player 100,000 points (which happens only in certain levels).
-## Hit Points, Score, and lives
+### Hit Points, Score, and lives
+The player will recieve a certain amount of points depending on the actions that it's showing on the screen, grabbing power ups killing enemies and also the amount of live that the player has when completing the stage adds up on the score sistem.
 # Controls
 - Move: Joystick on the arcade console or the arrow keys on the keyboard
 - Shoot: First button in the arcade console or 's' key on the keyboard (This action could be implemented on the keyboard using a different key)
