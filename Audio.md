@@ -6,12 +6,12 @@ Round 1, 2, 7, 10, 13, 16
 
 <details>
 <summary>Images</summary>
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG" width="500">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2.PNG" width="500">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7.PNG" width="500">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/10.PNG" width="500">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/13.PNG" width="500">
-<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/16.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG" width="400">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2.PNG" width="400">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7.PNG" width="400">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/10.PNG" width="400">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/13.PNG" width="400">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/16.PNG" width="400">
 </details>
 
 [02-Anti Ship Warfare A](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/02-AntiShipWarfareA.ogg)
