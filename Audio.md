@@ -62,7 +62,7 @@ Ending
 
 [Power-up](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00006.wav)
 
-[Audio 7](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00007.wav)
+[Death Big Enemy](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00007.wav)
 
 [Audio 8](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00008.wav)
 
