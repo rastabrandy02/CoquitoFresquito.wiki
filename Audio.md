@@ -5,7 +5,7 @@
 Round 1, 2, 7, 10, 13, 16
 
 <details>
-<summary>Example</summary>
+<summary>Images</summary>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1.PNG" width="500">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2.PNG" width="500">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7.PNG" width="500">
@@ -18,7 +18,7 @@ Round 1, 2, 7, 10, 13, 16
 Round 1-Tone, 2-Kaga, 7-Ise, 10-Mutsu, 13-Souryu
 
 <details>
-<summary>Example</summary>
+<summary>Images</summary>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/1-tone.PNG" width="500">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/2-Kaga.PNG" width="500">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/7-Ise.PNG" width="500">
@@ -29,26 +29,76 @@ Round 1-Tone, 2-Kaga, 7-Ise, 10-Mutsu, 13-Souryu
 [03-Ayako](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/03-Ayako.ogg)
 Round 3, 9
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/3-Ayako.PNG" width="500">
+</details>
+
 [04-Anti Air Warfare B](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/04-AntiAirWarfareB.ogg)
 Round 3, 4, 8, 14
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/3.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/4.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/8.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/14.PNG" width="500">
+</details>
 
 [05-Anti Ship Warfare B](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/05-AntiShipWarfareB.ogg)
 Round 4-Fuso, 8-Hiryu
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/4-Fuso.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/8-Hiryu.PNG" width="500">
+</details>
+
 [06-Maneuvers Failure](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/06-ManeuversFailure.ogg)
 Hit Ratio Result 2
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Maneuvers Fail.PNG" width="500">
+</details>
 
 [07-Maneuvers Success](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/07-ManeuversSuccess.ogg)
 Hit Ratio Result 1
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Maneuvers.PNG" width="500">
+</details>
+
 [08-Anti Air Warfare C](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/08-AntiAirWarfareC.ogg)
 Round 5, 9, 12, 15
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/5.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/9.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/12.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/15.PNG" width="500">
+</details>
 
 [09-Anti Ship Warfare C](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/09-AntiShipWarfareC.ogg)
 Round 5-Akagi, 12-Yamashiro, 15-Nagato, 16-Yamato
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/5-Akagi.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/12-Yamashiro.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/15-Nagato.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/16-Yamato.PNG" width="500">
+</details>
+
 [010-Maneuvers Success 2](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/010-ManeuversSuccess2.ogg)
 Hit Ratio Result 3
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Maneuvers.PNG" width="500">
+</details>
 
 [011-Daihiryu](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/011-Daihiryu.ogg)
 Round 6, 11
