@@ -156,6 +156,7 @@ All levels
 <summary>Images</summary>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Refuel.PNG" width="400">
 </details>
+
 ## FX
 
 [Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
