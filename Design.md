@@ -3,21 +3,6 @@
 * [Narrative structure](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Narrative-Structure)
 * [Analysis of each level](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#analysis-of-each-level)
     * [Stage 1](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-1)
-    * [Stage 2](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-2)
-    * [Stage 3](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-3)
-    * [Stage 4](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-4)
-    * [Stage 5](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-5)
-    * [Stage 6](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-6)
-    * [Stage 7](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-7)
-    * [Stage 8](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-8)
-    * [Stage 9](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-9)
-    * [Stage 10](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-10)
-    * [Stage 11](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-11)
-    * [Stage 12](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-12)
-    * [Stage 13](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-13)
-    * [Stage 14](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-14)
-    * [Stage 15](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-15)
-    * [Stage 16](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Stage-16)
 * [Gameplay](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Gameplay)
 * [Mechanics](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Mechanics)
     * [Difficulty](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Difficulty)
@@ -52,114 +37,6 @@ Image | Name | Hit Points | Points | Description
 ![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
 ![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
 ![]() | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down  
-## Stage 2
-At this stage, the Super Ace must shoot boats, planes and an aircraft carrier. When the aircraft carrier has been disabled, no more fighter jets will be released and you can move onto the Akayo stage.
-Image | Name | Hit Points | Points | Description  
--|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles  
-![]() | Red fighter | 1 | 100 | A plane that does a circular pattern 
-![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots 
-![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace
-![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
-![]() | Armored anti-air ship | 3 (per turret) | 100 (per turret) | A ship similar to the basic anti-air ship 
-![]() | Big size anti-air ship | 3 (per turret) | 100 (per turret) | A big size shit that has 11 anti-air turrets 
-![]() | Akayo | - | |Kaga sets the standards for all aircraft carriers that the player is going to encounter later in the game. It is only equipped with small guns on its edges, while the hull has two elevators where enemy aircraft are launched to attack the player. Destroying the first elevator fast will reveal a hidden Holstein
-
-## Stage 3
-This is a boss stage that rewards successful players with a larger energy gauge and bonus points. The enemy airship can only attack in two different ways; by shooting in a pattern that alternates between three and five shots. Use the directional keys and your roll and loop power-ups to avoid gunfire from the Akayo airship. Once you have disabled the Akayo, your next target will be the Fuso.
-Image | Name | Hit Points | Points | Description
--|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
-![]() | Green fighter | 1 | 100 | A plane that does a circular pattern 
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
-![]() | Red seaplane | 1 | 100 | A variant of the red plane that goes from one side to the other of the screen 
-![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
-![]() | Ayako | - | 0 |Ayako will appear at the top of the screen and stay there. It first shoots a handful of bullets at the player and then shoots a spread of bullets. Only the engines can be hit. Later in the game, the player will face Ayako 2 more times, in stage 9 and 13 respectively  
-## Stage 4
-The Fuso enemy Japanese mother bomber is easily eliminated. Shoot down the single escort plane that tails Fuso, and then focus on the remaining enemy ship. Defeating the Fuso battleship gives you no additional bonuses, but you can gain a speciality weapon at the beginning of the stage.
-Image | Name | Hit Points | Points | Description
--|-|-|-|-
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
-![]() | Green fighter | 1 | 100 | A plane that does a circular pattern
-![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
-![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
-![]() | Fuso | | | Fusō features various guns lined vertically as well as small guns around the bridge. The larger guns mean an increase in firepower meaning that it has a bit more difficulty
-
-## Stage 5
-Akagi is a large aircraft carrier that houses an unlimited number of fighter jets and flies alongside a single escort plane. Enemy planes can launch from one of the two-compartment levels on the Akagi. You will need to take out all Japanese fighter planes that emerge from the Akagi, shoot down the escort, and finally, defeat the aircraft carrier itself.
-Image | Name | Hit Points | Points | Description 
--|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
-![]() | Red with green dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
-![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
-![]() | Akagi | | | Akagi follows the same template laid by Kaga. It has a wider hull and more guns, however. 
-## Stage 6
-The Daihitryu stage consists of nothing but Japanese fighter jets. The escort power-up also appears on level 6. Shoot and navigate around all enemy planes on the screen in order to beat this level. When Daihiryu is complete, your total energy capacity will become larger, going from 72 up to 80.
-Image | Name | Hit Points | Points | Description 
--|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles 
-![]() | Green fighter | 1 | 100 | A plane that does a circular pattern
-![]() | Red fighter | 1 | 100 | A plane that goes from one side to another of the screen
-![]() | Grey plane | 1 | 100 | Similar to the green plane but it shots 
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-
-## Stage 7
-On the Ise stage, a battleship flanked by thee escorts needs to be defeated. The ship is equipped with cannons, and it can send out additional enemies from the rear propeller. On this level, players have the opportunity to find two different special icons. The Yashichi symbol comes up in 1943 for the first time, giving bonus points to all players that can shoot it. The special fruit emblem also yields bonus points.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 8
-Level 8 features another Japanese aircraft carrier. The Super Ace has to destroy four flying escorts along with the Hiryu to proceed. Multiple escort power-ups are scattered throughout the Hiryu stage. The Hiryu aircraft carrier fires cannons and sends out fighter jets.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 9
-This ninth level named Akayo is not to be confused with the fourth stage of the same name. Both Ayako bosses are mother bomber planes, but the enemy that appears on level nine is harder to destroy. After you have shot all escort planes, start your assault on the Ayako. It will take more bullets to defeat Ayako 2, but you will also get a special bonus at the end. Total energy storage capacity increases by another 8 points.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 10
-At the beginning of the Mutsu stage is a fuel refill icon. It is crucial that this refill power-up is obtained because your fuel stores will be running low. The Mutsu is a Japanese battleship that has a multitude of long-range weapons on board. You will need to maneuver the Super Ace away from gunfire and three escorts to complete this level.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 11
-The second version of the Daihiryu stage also features a squadron of enemy jets. However, large sized planes appearing on this level will have the ability to send out smaller attack planes. Although small, the planes will come directly toward the Super Ace, and cause a large amount of damage.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 12
-Completing Yamashiro will give the Super Ace's energy tank a maximum capacity of 96. First, a battleship named Yamashiro, its two escorts and a bevy of attack planes have to be destroyed. There are no known power-ups on this stage. Use the three-way gun to quickly take out all enemies and go on to the next level in 1943.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 13
-On level 13, the Soryu aircraft carrier serves as a dual level launch pad for enemy jets. Your objective is to avoid getting hit by cannon fire while simultaneously shooting all of the attack planes that come out of the Soryu. Destroy at least 90% of the aircraft carrier and you will beat level 13.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 14
-In the Akayo's third appearance, the Japanese mother bomber poses a challenging threat. Shooting more bullets that travel faster, the Akayo 3 is the last enemy plane that you will encounter with this specific set of weapons. The Akayo 3 has to be taken down to 30% health before you can go onto the next stage.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 15
-Both a Yashichi icon and an increased energy gauge size can be obtained by the end of the Nagato stage. In this mission, the pilot of the Super Ace will be approached by six flying escorts while hovering over the battleship below. The Nagato has to be totally annihilated along with its escorts. This Japanese battleship serves as great practice for the last boss on the final stage.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
-## Stage 16
-On the 16th and final level of 1943 – The Battle of Midway, you will have one final opportunity to earn a special icon bonus before facing the last opponent. The Yamato is a sizable battleship that is nearly identical in appearance to the Nagato. Again, you will need to take out a Japanese battleship and its six various escorts.  
-
-The Super Ace will have to make use of everything in its arsenal to bring the Yamato down. The final boss can be quite deceptive as it appears to use standard weapons. A high velocity cannon on board the Yamato is capable of depleting the majority of your energy with one hit. You may receive bonus points for completing the Yamato stage with a high level of accuracy. No additional features or bonus levels become available after the completion of 1943.
-Image | Name | Hit Points | Points | Description | Other stages where it can be found
--|-|-|-|-|-
 # Gameplay
 
 # Mechanics
