@@ -108,5 +108,5 @@ Ending
 
 [Audio 29](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00029.wav)
 
-[Audio 30](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00030.wav)
+[Stage Completed](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00030.wav)
 
