@@ -103,23 +103,59 @@ Hit Ratio Result 3
 [011-Daihiryu](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/011-Daihiryu.ogg)
 Round 6, 11
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/6-Daihiryu.PNG" width="500">
+</details>
+
 [012-Anti Air Warfare D](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/012-AntiAirWarfareD.ogg)
 Round 6, 11
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/6.PNG" width="500">
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/11.PNG" width="500">
+</details>
 
 [013-Last Ayako](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/013-LastAyako.ogg)
 Round 14
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/3-Ayako.PNG" width="500">
+</details>
+
 [014-Last Stage Clear](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/014-LastStageClear.ogg)
-Final stage
+Enter Name
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/LastStageClear.PNG" width="500">
+</details>
 
 [015-Ending](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/015-Ending.ogg)
 Ending
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Ending.PNG" width="500">
+</details>
+
 [016-Credits](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/16-Credits.ogg)
 Credits roll
 
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Credits.PNG" width="500">
+</details>
+
 [017-Refuel](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/017-Refuel.ogg)
 All levels
+
+<details>
+<summary>Images</summary>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/Screenshot/Refuel.PNG" width="500">
+</details>
 ## FX
 
 [Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
