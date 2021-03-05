@@ -44,3 +44,7 @@ Final stage
 
 [015-Ending](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/015-Ending.ogg)
 Ending
+
+# FX
+
+[Algo](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
