@@ -46,6 +46,11 @@ Final stage
 [015-Ending](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/015-Ending.ogg)
 Ending
 
+[016-Credits](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/16-Credits.ogg)
+Credits roll
+
+[017-Refuel](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/017-Refuel.ogg)
+All levels
 ## FX
 
 [Basic Shot](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00000.wav)
