@@ -25,6 +25,7 @@ In 1943: The battle of Midway, we start in a carrier ship that is destroyed by t
 # Analysis of each level
 - We are going to analize the first level of 1943:The battle of midway.
 - All the hit points are analized with the defaul weapon of the Super Ace
+- All the basic enemy names are based on their look beacause there's not an specific name for them
 
 
 ## Stage 1
@@ -34,8 +35,9 @@ Image | Name | Hit Points | Points | Description
 -|-|-|-|-
 ![]() | Green plane | 1 | 100 | Basic enemy 
 ![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
+![]() | Red hidroplane | 1 | 100 | A basic enemy that goes from one side to another of the screen
 ![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
-![]() | Red with red dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![]() | Red with blue dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
 ![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
 ![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
 ![]() | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
