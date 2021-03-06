@@ -33,14 +33,14 @@ At the beginning of 1943 – The Battle of Midway, your ship gets destroyed, you
 
 Image | Name | Hit Points | Points | Description 
 -|-|-|-|-
-![]() | Green plane | 1 | 100 | Basic enemy 
-![]() | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
-![]() | Red hidroplane | 1 | 100 | A basic enemy that goes from one side to another of the screen
-![]() | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
-![]() | Red with blue dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
-![]() | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
-![]() | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/ship.png) | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenplane.png) | Green plane | 1 | 100 | Basic enemy 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redplane.png) | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redhydroplane.png) | Red hidroplane | 1 | 100 | A basic enemy that goes from one side to another of the screen
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenreddot.png) | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redbiplane.png) | Red with blue dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenbiplane.png) | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/bigbiplane.png) | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/ship.png) | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
 ![]() | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down  
 
 - In terms of difficulty the first stage is a kind of tutorial to get used to the mechanics of the game, during the level the difficulty goes up by adding more enemies to fight.
@@ -68,7 +68,7 @@ If the player's energy drops below 0, the plane will be destroyed and a message 
 
 Sprites | Name | Description
 ------------ | ------------ | -------------
-![]() | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/3way.png) | 3 Way | Allows the player's fighter to fire a three-way spreading shot that is useful for shooting down multiple enemies at a time.
 ![]()  | Auto | Rapid-fire, large-calibre machine guns. Easy to use and are more powerful than standard guns. Replaced by the Laser in 1943 Kai.  
 ![]() | Shell | Fires high-damaging shells in a straight line with no spread. Powerful, but it would take some doing to line up accurate shots. A wider spread can be achieved with the Side Fighters power-up.
 ![]()  | Shot Gun | A short-ranged weapon that fires a powerful spreading blast of anti-aircraft buckshot. Poor reach and slow rate of fire, but useful in the right hands. It can also destroy enemy projectiles. Can be upgraded for improved range and firepower by collecting the Shot Gun icon twice in a row. This power-up was reworked in 1943 Kai, with a more reliable projectile spread and twice the power than in the original.
