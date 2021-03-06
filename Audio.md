@@ -213,9 +213,9 @@ All levels
 
 [Dodge](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00026.wav)
 
-[Audio 27](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00027.wav)
+[Boss Death Explosion (Ship)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00027.wav)
 
-[Audio 28](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00028.wav)
+[Boss Death Explosion (Plane)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00028.wav)
 
 [Small Explosions (Ship Destroyed)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00029.wav)
 
