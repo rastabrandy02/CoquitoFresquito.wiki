@@ -6,4 +6,4 @@
 
 All those realistic elements are contrasted with some less realistic details because the objective is to keep the player engajed and create an illusion of epicity. This is very common in the videogame industry and other types of media, like cinema, because the objective is to idealize the conflict and make a "great story" out of a bellical event in history.
 
-You can look at all the sprite sheet in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
+You can look at all the sprite sheets in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
