@@ -185,9 +185,9 @@ All levels
 
 [Audio 12](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00012.wav)
 
-[Audio 13](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00013.wav)
+[Small Turret Destroyed](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00013.wav)
 
-[Audio 14](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00014.wav)
+[Big Turret Destroyed](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00014.wav)
 
 [Descending To Low Altitude](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00015.wav)
 
