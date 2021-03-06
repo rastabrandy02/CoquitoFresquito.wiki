@@ -217,7 +217,7 @@ All levels
 
 [Audio 28](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00028.wav)
 
-[Audio 29](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00029.wav)
+[Small Explosions (Ship Destroyed)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00029.wav)
 
 [Stage Completed](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00030.wav)
 
