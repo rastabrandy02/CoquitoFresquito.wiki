@@ -1,4 +1,3 @@
-# Design
 # Page content
 * [Narrative structure](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Narrative-Structure)
 * [Analysis of each level](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#analysis-of-each-level)
