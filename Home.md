@@ -1,8 +1,9 @@
 # Coquito Fresquito Project 1 : 1943: The Battle of Midway
 <p align="center">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Home/logo.png" heigth=600 width=600>
-</p> 
-CoquitoFresquito logo
+</p>   
+CoquitoFresquito logo 
+ 
 ## Team Photo
 <p align="center">
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Home/cokitofreskitoteamphoto.png" heigth=600 width=600>
