@@ -13,18 +13,18 @@
 * [Controls](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Design#Controls)
 
 # Narrative Structure
-The game occurs during the 1943's battle of Midway. The battle of Midway happened between the 4th and 7th of June 1942, during the pacific war. During this battle the US stopped the advancement of the japanese, denying the occupation of the Midway atoll. This was one of the most important events of the pacific war since it was an inflection point between the forces involved.
+The game occurs during the 1943's battle of Midway. The battle of Midway happened between the 4th and 7th of June 1942, during the pacific war. During this battle the US stopped the advancement of the Japanese, denying the occupation of the Midway Atoll. This was one of the most important events of the pacific war since it was an inflexion point between the forces involved.
 
-In 1943: The battle of Midway, we start in a carrier ship that is destroyed by the japanese and our objective is to destroy the japanese forces and defeat the main targets of the mission in order to win the battle of Midway.  
+In 1943: The Battle of Midway, we start in a carrier ship that is destroyed by the Japanese and our objective is to destroy the Japanese forces and defeat the main targets of the mission in order to win the battle of Midway.  
 <p align="center">
   <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/gamplay.png">
 </p>
 
 
 # Analysis of each level
-- We are going to analize the first level of 1943:The battle of midway.
-- All the hit points are analized with the defaul weapon of the Super Ace
-- All the basic enemy names are based on their look beacause there's not an specific name for them
+- We are going to analyze the first level of 1943:The battle of midway.
+- All the hit points are analyzed with the default weapon of the Super Ace
+- All the basic enemy names are based on their look because there's not a specific name for them
 
 
 ## Stage 1
@@ -81,7 +81,7 @@ Sprites | Name | Description
 ![]()  | Sakichi | A five-pointed star icon providing 5,000 bonus points and completely fills up the weapon usage timer upon acquisition. Very rare, and can only be acquired in certain levels by shooting a Messerschmitt Me 163 Komet in a way that makes it spin out and turn into a star.
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/35.png)  | Mobi-chan | The chibi version of the Mobilsuit from Side Arms Hyper Dyne. This appears when the player completely destroys an enemy aircraft carrier (100% destruction rate), and during the sequence in which it explodes with debris flying around and the bridge blows up. Shooting Mobi-chan earns the player 100,000 points (which happens only in certain levels).
 ### Hit Points, Score, and lives
-The player will recieve a certain amount of points depending on the actions that it's showing on the screen, grabbing power ups killing enemies and also the amount of live that the player has when completing the stage adds up on the score sistem.
+The player will receive a certain amount of points depending on the actions that it's showing on the screen, grabbing power-ups killing enemies and also the amount of life that the player has when completing the stage adds up on the scoring system.
 ## Controls
 - Move: Joystick on the arcade console or the arrow keys on the keyboard
 - Shoot: First button in the arcade console or 's' key on the keyboard (This action could be implemented on the keyboard using a different key)
