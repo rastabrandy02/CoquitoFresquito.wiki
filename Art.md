@@ -9,5 +9,6 @@ You can look at all the sprite sheets in [here](https://github.com/rastabrandy02
 
 ## Analysis of each level
 - For this section we are going to focus on the first stage of the game
-The first stage of the game is transcurred on two different heights, first of all the Super Ace will encounter enemies on a only plane accessible section where the only tilesets that the player can see is clouds, sea and some far away land. By the middle of the stage the Super Ace goes in a lower heigth in order to attack Tone the first boss, for this section the player can see land and sea but not clouds.  
+The first stage of the game is transcurred on two different heights, first of all the Super Ace will encounter enemies on a only plane accessible section where the only tilesets that the player can see is clouds, sea and some far away land. By the middle of the stage the Super Ace goes in a lower heigth in order to attack Tone the first boss, for this section the player can see land and sea but not clouds. 
+ 
 You can look at the tilemap [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art/Tilemap)
