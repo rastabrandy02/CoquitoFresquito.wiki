@@ -209,7 +209,7 @@ All levels
 
 [PLayer Spawn](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00024.wav)
 
-[Audio 25](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00025.wav)
+[Small Explosion (Plane Boss Partially Destroyed)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00025.wav)
 
 [Dodge](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00026.wav)
 
