@@ -3,11 +3,11 @@
 
 Similar games besides the 19XX series are:
 
-* Vulgus(1984)
-* Desperado(1985)
-* Argus(1986)
-* Legendary wings(1987)
-* Aerofighters(1992)
+* Vulgus (1984)
+* Desperado (1985)
+* Argus (1986)
+* Legendary wings (1987)
+* Aerofighters (1992)
 
 ## Positioning
 The game was released globally, making it fairly popular.
