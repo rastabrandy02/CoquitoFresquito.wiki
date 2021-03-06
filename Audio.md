@@ -1,4 +1,3 @@
-# Audio
 ## Music
 
 [01-Anti Air Warfare A](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Audio/01-AntiAirWarfareA.ogg)
