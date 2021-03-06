@@ -207,7 +207,7 @@ All levels
 
 [Audio 23](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00023.wav)
 
-[Audio 24](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00024.wav)
+[PLayer Spawn](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00024.wav)
 
 [Audio 25](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00025.wav)
 
