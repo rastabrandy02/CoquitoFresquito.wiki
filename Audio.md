@@ -203,7 +203,7 @@ All levels
 
 [Low Altitude Bomb](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00021.wav)
 
-[Secret Dodge](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00022.wav)
+[Emergency Dodge](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00022.wav)
 
 [Audio 23](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00023.wav)
 
