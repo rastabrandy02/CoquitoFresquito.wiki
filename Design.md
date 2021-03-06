@@ -39,7 +39,7 @@ Image | Name | Hit Points | Points | Description
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redbiplane.png) | Red with blue dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenbiplane.png) | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/bigbiplane.png) | Shooting green bimotor plane | 32 | 6000 | Miniboss that shoots in a sinusoidal way and goes in the same direction as the Super Ace 
-![]https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/ship.png) | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/ship.png) | Basic anti-air ship | 3 (per turret) | 100 (per turret) | A medium size ship that has 5 anti-air turrets 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/ship%203.png) | Tone | - | 26300 | Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down  
 
 - In terms of difficulty the first stage is a kind of tutorial to get used to the mechanics of the game, during the level the difficulty goes up by adding more enemies to fight.
