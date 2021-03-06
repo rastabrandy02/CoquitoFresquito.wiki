@@ -177,7 +177,7 @@ All levels
 
 [Audio 8](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00008.wav)
 
-[Coin Introduced](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00009.wav)
+[Coin Introduced (2)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00009.wav)
 
 [Audio 10](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00010.wav)
 
@@ -193,7 +193,7 @@ All levels
 
 [Low Energy Alarm](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00016.wav)
 
-[Audio 17](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00017.wav)
+[Coin Introduced (1)](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00017.wav)
 
 [Audio 18](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00018.wav)
 
