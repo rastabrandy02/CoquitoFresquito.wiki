@@ -1,5 +1,3 @@
-# General Analysis
-
 ## Genre
 1943 is a Shoot'em up subcategory called Vertical scrolling shooter.
 
