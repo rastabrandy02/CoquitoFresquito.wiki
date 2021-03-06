@@ -4,4 +4,3 @@
 4. [UI](https://github.com/rastabrandy02/CoquitoFresquito/wiki/UI)
 5. [Audio](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Audio)
 6. [Art](https://github.com/rastabrandy02/CoquitoFresquito/wiki/Art)
-7. [External Links](https://github.com/rastabrandy02/CoquitoFresquito/wiki/External-Links)
