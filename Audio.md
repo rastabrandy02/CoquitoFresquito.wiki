@@ -177,7 +177,7 @@ All levels
 
 [Audio 8](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00008.wav)
 
-[Audio 9](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00009.wav)
+[Coin Introduced](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00009.wav)
 
 [Audio 10](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/FX/P1943_00010.wav)
 
