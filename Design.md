@@ -88,6 +88,9 @@ The player will receive a certain amount of points depending on the actions that
 - Bomb: Second button on the arcade console or 'x' key on the keyboard (This action could be implemented on the keyboard using a different key)
 - Dodge: Pressing the shooting button and the bomb button at the same time
 - Start: Start button on the arcade console or enter key on the keyboard
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/controls.jpg">
+</p>
 
 ## Bosses
 
