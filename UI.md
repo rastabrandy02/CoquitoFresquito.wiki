@@ -10,9 +10,17 @@ On the right side of the game menu we see the same UI, that only appears if ther
 
 - The leaderboard is the menu that appears after dying and shows the high scores stored in that machine.  
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/HUD.png)
+
+
 - If a stage is divided into two parts (high altitude and low altitude), the player must defeat at least 70% of the enemies of the high altitude part, if not, a black screen will appear with the % of enemies defeated and a message indicating that the approximation has failed and the mission is aborted, returning the player to the start of the stage.  
+
 - If the player is not able to defeat the boss of the stage in the time given, a similar menu will appear and the player will return to the start of the stage or to the start of the low altitude section, depending on the stage.  
-- After completing each stage, the player will see a screen with the % of enemies destroyed and a small animation that depends on the boss of the stage. - After this menu, the player will see a screen with the number of the stage that has been cleared, the special bonus score, the new maximum energy, the energy that has been refilled and the final addition of score for each dodge (R) that has not been used.  
+
+- After completing each stage, the player will see a screen with the % of enemies destroyed and a small animation that depends on the boss of the stage.
+
+ - After this menu, the player will see a screen with the number of the stage that has been cleared, the special bonus score, the new maximum energy, the energy that has been refilled and the final addition of score for each dodge (R) that has not been used.  
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/missioncompleated.png)
+
+
 - The last menu appears after defeating the final boss, which is only the conclusion of the story  
 You can check the UI sprite sheet [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art/UI)
