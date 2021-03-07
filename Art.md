@@ -7,6 +7,10 @@ All those realistic elements are contrasted with some less realistic details bec
 <p>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptArt1.jpg" height=500 width=800>
 </p>
+<p>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/arcadeui.png">
+</p>
+
 
 You can look at all the sprite sheets in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
 
