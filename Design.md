@@ -93,27 +93,78 @@ The player will receive a certain amount of points depending on the actions that
 
 1. **Tone (Japanese Heavy Cruiser)**
 * Being the very first boss, Tone is an example of what's to come. It has a few guns lined vertically on its hull and four smaller guns on the bridge, but it fires at a slow rate, making it easy to take it down.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/ship%203.png">
+</p>
+
 2. **Kaga (Japanese Aircraft Carrier)**
 * Kaga sets the standards for all aircraft carriers that the player is going to encounter later in the game. It is only equipped with small guns on its edges, while the hull has two elevators where enemy aircraft are launched to attack the player. Destroying the first elevator fast will reveal a hidden Holstein.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/kaga.png">
+</p>
+
 3. **Ayako (Japanese Mother Bomber)**
 * Ayako will appear at the top of the screen and stay there. It first shoots a handful of bullets at the player and then shoots a spread of bullets. Only the engines can be hit. Later in the game, the player will face Ayako 2 more times, in stage 9 and 13 respectively.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/akayo.png">
+</p>
+
 4. **Fusō (Japanese Battleship)**
 * Fusō features various guns lined vertically as well as small guns around the bridge. The larger guns mean an increase in firepower meaning that it has a bit more difficulty.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/fusoYamashiro.png">
+</p>
+
 5. **Akagi (Japanese Aircraft Carrier)**
 * Akagi follows the same template laid by Kaga. It has a wider hull and more guns, however.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/akagi.png">
+</p>
+
 6. **Daihiryu (Japanese Aircraft Squadron)**
 *  Daihiryu will appear as a squadron of bombers like the enemies fought beforehand, but with some colour changes. The squadron will fly from above and behind. Instead of actually shooting, they will spawn small fighters which will kamikaze at the player. It appears another time at the 11th level.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/dahitu.png">
+</p>
+
 7. **Ise (Japanese Battleship)**
 * Ise is a battleship, but the frontal part of its hull has a resemblance to the aircraft carriers, with an aircraft elevator that allows it to launch fighters at the player all while constantly shooting. It is the only boss in the game with a hybrid design.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/ise.png">
+</p>
+
 8. **Hiryū (Japanese Aircraft Carrier)**
 * Hiryū is very similar to Kaga, only with more aircraft elevators on its hull.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/hiru.png">
+</p>
+
 9. **Mutsu (Japanese Battleship)**
 * Mutsu is the fourth battleship fought in the game. It follows the same pattern as the previous battleships, but exceptionally harder.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/MutsuNagato.png">
+</p>
+
 10. **Yamashiro (Japanese Battleship)**
 * Yamashiro is identical to Fuso, with a series of vertically lined cannons and small guns around the bridge.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/yamashiro.png">
+</p>
+
 11. **Sōryū (Japanese Aircraft Carrier)**
 * Sōryū is the last aircraft carrier fought in the game. Its design is identical to Hiryu.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/Hiryu-Soryu.png">
+</p>
+
 12. **Nagato (Japanese Battleship)**
 * Nagato has an identical design to Mutsu, but more aggressive.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/MutsuNagato.png">
+</p>
+
 13. **Yamato (Japanese Battleship and Final Boss)**
 * Yamato is the largest battleship, with three-barreled cannons on both the front and rear and on its bridge, it is equipped with a lot of smaller cannons. Failing to get a 100% destruction rate on this boss will force the player to replay the whole fleet approaching section again.
+<p align="center">
+  <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/yamato.png">
+</p>
