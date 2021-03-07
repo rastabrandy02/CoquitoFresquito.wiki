@@ -14,14 +14,18 @@ We found some conceptual art in order to promote the game and to be used in the 
 <p>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/arcadeui.png">
 </p>
-
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/concepart2.jpg)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart4.jpg)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.png)
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.jpg)
-
-
-
+<p>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/concepart2.jpg" height=400 width=1000>
+</p>
+<p>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart4.jpg" height=1000 width=593>
+</p>
+<p>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.png">
+</p>
+<p>
+<img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.jpg">
+</p>
 
 ## Analysis of each level
 - For this section, we are going to focus on the first stage of the game  
