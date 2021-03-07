@@ -34,7 +34,7 @@ Image | Name | Hit Points | Points | Description
 -|-|-|-|-
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenplane.png) | Green plane | 1 | 100 | Basic enemy 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redplane.png) | Red plane | 1 | 100 | Similar to the green plane but it flies doing circles
-![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redhydroplane.png) | Red hidroplane | 1 | 100 | A basic enemy that goes from one side to another of the screen
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redhydroplane.png) | Red hydroplane | 1 | 100 | A basic enemy that goes from one side to another of the screen
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenreddot.png) | Green with red dot plane | 1 | 100 | A variant of the basic enemy that has a return circle pattern 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/redbiplane.png) | Red with blue dot plane | 1 | 100 | Similar to the red plane but it can shoot when it goes forward 
 ![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Design/greenbiplane.png) | Green bimotor plane| 6 | 100 | A bigger version of the green plane, but goes in the same direction as the Super Ace and can shoot 
