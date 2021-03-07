@@ -4,6 +4,10 @@
  This intention is recognizable in the death animations (all of those are big explosions compared to the objects that are being destroyed), the bullets (all shots are spectacular, some of them even unrealistic), the effects of the bombs (the bombs will cause a lightning storm on high altitude areas or a great water wave in low altitude areas) and the exaggeration in the design of the bosses.
 
 All those realistic elements are contrasted with some less realistic details because the objective is to keep the player engaged and create an illusion of epicity. This is very common in the videogame industry and other types of media, like cinema, because the objective is to idealize the conflict and make a "great story" out of a bellicose event in history.
+
+You can look at all the sprite sheets in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
+## Art
+We found some conceptual art in order to promote the game and to be used in the arcade machine
 <p>
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptArt1.jpg" height=500 width=800>
 </p>
@@ -11,8 +15,13 @@ All those realistic elements are contrasted with some less realistic details bec
 <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/UI/arcadeui.png">
 </p>
 
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/concepart2.jpg)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart4.jpg)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/conceptart3.jpg)
 
-You can look at all the sprite sheets in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
+
+
 
 ## Analysis of each level
 - For this section, we are going to focus on the first stage of the game  
