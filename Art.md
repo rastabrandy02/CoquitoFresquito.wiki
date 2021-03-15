@@ -6,6 +6,38 @@
 All those realistic elements are contrasted with some less realistic details because the objective is to keep the player engaged and create an illusion of epicity. This is very common in the videogame industry and other types of media, like cinema, because the objective is to idealize the conflict and make a "great story" out of a bellicose event in history.
 
 You can look at all the sprite sheets in [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art)
+## Enemies
+### Green planes
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/green%20plane%203.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/green%20plane%206.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/green%20plane%204.png)
+
+### Red planes
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/red%20plane%203.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/red%20plane%206.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/red%20plane%204.png)
+
+### Cannons
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/cannon%202.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/cannon%203.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/cannon.png)
+
+### Ships
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/ship.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Enemies/ship%203.png)
+
+## Tiles
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Tilemap/clouds.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Tilemap/map.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Tilemap/sky.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/Tilemap/water.png)
+
+## VFX
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/VFX/lightning.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/VFX/explosion%205.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/VFX/explosion%202.png)
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/VFX/shot.png)
+
 ## Art
 We found some conceptual art in order to promote the game and to be used in the arcade machine
 <p>
