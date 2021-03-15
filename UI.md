@@ -23,4 +23,11 @@ On the right side of the game menu we see the same UI, that only appears if ther
 
 
 - The last menu appears after defeating the final boss, which is only the conclusion of the story  
-You can check the UI sprite sheet [here](https://github.com/rastabrandy02/CoquitoFresquito/tree/main/Wiki_Resources/Art/UI)
+
+## Spritesheets
+
+![Life bar](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/UI/life%20bar.png)
+
+![Energy & score](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/UI/score%20numbers%20and%20energy.png)
+
+![Letters & numbers](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/Art/UI/text.png)
