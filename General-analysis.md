@@ -38,10 +38,15 @@ Resolution | 336 Pixels | 240 Lines
 Clock Freq | 7.16 MHz | 
 <p align="center">
    <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/General_Analysis/1943-battle-of-midway-cabinet.jpg">
+ <img src="https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/General_Analysis/maxresdefault.jpg" height=500 width=800>
 </p>
+
 
 ## Info
 ### 1943
+
+![](https://github.com/rastabrandy02/CoquitoFresquito/blob/main/Wiki_Resources/General_Analysis/capcomlogo.png)
+
 
 **Developer(s):**	Capcom
 
@@ -54,6 +59,8 @@ Clock Freq | 7.16 MHz |
 **Original release:** June 1987 (Arcade)
 
 **Mode(s):**	Single-player, 2 player Co-op
+
+
 
 ### 1943 Kai
 **Program:** Y.Ochiai
